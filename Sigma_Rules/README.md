@@ -13,25 +13,23 @@ These rules have been validated using the following Sigma rule conversation tool
 Do not edit "log source-product:" unless you are editing the rule to meet specific logsources/fields and know your environment.
 
 # Template #
-CISA uses the following custom template for Sigma rules: 
-## CISA THREAT HUNTING ## 
+CISA uses the following custom template for Sigma Rules:
 
-  ############ README ############### 
+#CISA THREAT HUNTING#
 
-## Edit rules and queries as needed for your hunt and based on your environment. 
+                          ###READ ME###
 
-## Ensure your EDR/SIEM instance has enough memory to run these AND/OR condition-based queries. May take longer to run than conventional Sigma rule query.  
+#Edit rules and queries as needed for your hunt and based on your environment.
 
-## Do not edit "logsource-product:" unless you are editing this rule to meet specific logsources/fields and know your environment. 
+#Ensure your EDR/SIEM instance has enough memory to run these AND/OR condition-based queries. May take longer to run than conventional Sigma rule query.  
 
-## TLP GREEN + Please use local installation of Sigma to convert this rule. 
+#Do not edit "logsource-product:" unless you are editing this rule to meet specific logsources/fields and know your environment. 
 
-## TLP CLEAR may convert rules using online converter of choice. 
+#TLP GREEN + Please use local installation of Sigma to convert this rule. 
 
-                            ################################### 
+#TLP CLEAR may convert rules using online converter of choice.
 
-  
-
+                              ########
 title: #Purpose of Rule (short) 
 
 incident: #identifyingnumber 
@@ -44,9 +42,7 @@ status: #stable/test/experimental/deprecated
 
 description: #Longer description here for the purpose of the rule. Note what the rule is catching or identifying - malware samples or threat actor activity (network, command line, etc). In some cases, multiple rules need to be written to identify various types of activities, like network, event, or files. 
 
-references: 
-
-    - #Put references here you used where you got IOCs from, can be MAR or OSINT links. 
+references:  #Put references here you used where you got IOCs from, can be MAR or OSINT links.
 
 author: CISA  
 
@@ -132,6 +128,7 @@ falsepositives:
 
     - Analyst may need to make adjustments to the query as required. 
 
-  
+level: #low/medium/high/critical
 
-level: #low/medium/high/critical 
+
+
