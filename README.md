@@ -5,3 +5,4 @@ This repository provides a collection of detection rules designed to identify su
 
 ## Repository Contents ##
   -  Sigma_Rules: A collection of Sigma detection rules for SIEM platforms to identify suspicious activity and potential threats.
+  -  BOD-26-04: A collection of Sigma detection rules intended to help FCEB agencies with performing forensic triage efforts for the higher risk vulnerabilities.  
